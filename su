@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Food Around SU</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                Food Around SU
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#">หน้าแรก</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#food-section">ของกินรอบม.ศิลปากร</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#creator-section">ผู้จัดทำ</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <div class="container py-5 text-center">
+        <h1 class="display-4 text-orange mb-4">SUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUU!!!!!!</h1>
+        <!--ใส่อาหารตรงนี้-->
+
+       
+        <style>
+            .carousel-item img {
+                width: 100%;
+                height: 380px;
+                /* ความสูงรูปเท่ากัน */
+                object-fit: cover;
+                /* รักษาสัดส่วนภาพ */
+                border-radius: 10px;
+            }
+        </style>
+
+        <div class="container mt-5">
+
+            <div class="row align-items-center">
+
+                <!-- ซ้าย : Carousel -->
+                <div class="col-md-6 mb-4">
+
+                    <div id="carouselBoatNoodle" class="carousel slide" data-bs-ride="carousel">
+
+                        <div class="carousel-inner">
+
+                            <div class="carousel-item active">
+                                <img src="https://lh3.googleusercontent.com/gps-cs-s/AHVAweqZDnhvtzXsTX8H5gP9T1MjsyLHtN9BvYuOmEInQHHwmr19DSmuFxmuNFra9o6We_aC9rex0NPLfpRGh5ASG9nZKAnSn-RIjSmbcoTmqkq9JA9nxMgD7YGCh118qt7WKhsw6hiUOw=s680-w680-h510-rw"
+                                    alt="Slide 1">
+                            </div>
+
+                            <div class="carousel-item">
+                                <img src="https://scontent.fbkk22-7.fna.fbcdn.net/v/t39.30808-6/468567435_2386588465007860_6800797842277782456_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=107&ccb=1-7&_nc_sid=2a1932&_nc_eui2=AeFgJSjJufezilOE5Y-WRUUJaUhdRNJpTMdpSF1E0mlMx82tdzAJHcpvzVuZmT4NJYJ0Hq6niSkB3NMITDwxLvXE&_nc_ohc=n6f33bcWS6AQ7kNvwEcDSdg&_nc_oc=AdlSkoMoFHTlv4Pvr3BSJLrGUdca_XgaaSZOnLtJrY0Kf7RNNz447vnewnt4_HkpCgM&_nc_zt=23&_nc_ht=scontent.fbkk22-7.fna&_nc_gid=EIdKiEnBp5GqaMqF5swznQ&_nc_ss=8&oh=00_AfxqTdd1-RJIKz3oAORqEf8kcvEA0zVgiesOiFO2L5MH0w&oe=69BD56ED"
+                                    alt="Slide 2">
+                            </div>
+
+                            <div class="carousel-item">
+                                <img src="https://img.wongnai.com/p/1600x0/2020/03/03/fedbdbca35564e5b90273d423a567aa3.jpg"
+                                    alt="Slide 3">
+                            </div>
+
+                        </div>
+
+                        <button class="carousel-control-prev" type="button" data-bs-target="#carouselBoatNoodle"
+                            data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon"></span>
+                        </button>
+
+                        <button class="carousel-control-next" type="button" data-bs-target="#carouselBoatNoodle"
+                            data-bs-slide="next">
+                            <span class="carousel-control-next-icon"></span>
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- ขวา : ข้อมูลร้าน -->
+                <div class="col-md-6 text-start lh-lg">
+
+                    <h2 class="fw-bold mb-3">ก๋วยเตี๋ยวเรือ ท่าสนาม 🍜</h2>
+
+                    <p class="mb-4">
+                        ร้านนี้คือร้านก๋วยเตี๋ยวเรือในดวงใจเด็กศิลปากร รสชาติอร่อยมาก ราคาดีสุดๆ
+                        เริ่มต้นชามเล็ก 15 พิเศษ 30 มีทั้งก๋วยเตี๋ยวเรือ น้ำใส ต้มยำ
+                        ทีเด็ดคือของกินเล่นกากเจียวและลูกชิ้นปิ้ง 
+                        หน้าโรงเรียนสาธิตศิลปากร
+                    </p>
+
+                    <h5 class="fw-semibold">จุดเด่นของร้านนี้</h5>
+
+                    <ul class="ps-3">
+                        <li>เปิด 08.00 - 21.00 </li>
+                        <li>รสชาติเป็นเอกลักษณ์ น้ำซุปเข้มข้น</li>
+                        <li>อยู่ข้างมหาลัยศิลปากร</li>
+                        <li>มีแคปหมูและหมูกระจกบริการ</li>
+                        <li>ราคาเป็นมิตร ปริมาณเยอะ</li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!--อันแรก-->
+
+        <div class="container mt-5">
+
+            <div class="row align-items-center">
+
+                <!-- ซ้าย : ข้อมูลร้าน -->
+                <div class="col-md-6 text-start lh-lg">
+
+                    <h2 class="fw-bold mb-3">หมูกะทะ บ้านลูกหมู</h2>
+
+                    <p class="mb-4">
+                        ร้านนี้คือกินบ่อยมากขายเป็นชุด ราคาดี ส่วนมากสั่งชุดละ300
+                        วัตถุดิบดี กุ้งคือสดสุดๆ หมูสไลด์มาบางมาก น้ำจิ้มอร่อยไม่เลี่ยน คือเมนูสามารถสั่งเพิ่มเติมได้
+                        แต่ก็เสียตั้งเป็นจานๆ เป็นร้านหมูกะที่ถูกต้อง กะหล่ำปลี มาม่าส้มตำ บุฟเฟ่ต์ 
+                        ร้านอยู่ใกล้ๆ กับข้าวมันไก่ป่าจ๋า บรรยากาศดี้
+                        ตอนเก็บตั้งจะมีน้ำ หวานมาเสิร์ฟพรีให้ล้างปากด้วยคนละแก้วเลย 
+                        อร่อยสดชื่นๆ เมนูน้ำก็คละกันไปแล้วแต่วัน
+                    </p>
+
+                    <h5 class="fw-semibold">จุดเด่นของร้าน หมูกะทะ บ้านลูกหมู</h5>
+
+                    <ul class="ps-3">
+                        <li>เปิดทุกวัน 15:00 - 0:00 น.</li>
+                        <li>กะหล่ำปลี มาม่า ส้มตำ เติมไม่อั้น</li>
+                        <li>วัตถุดิบสดสะอาด มีคุณภาพ</li>
+                        <li>สไตล์มินิมอล บรรยากาศดี</li>
+                    </ul>
+
+                </div>
+
+
+                <!-- ขวา : Carousel -->
+                <div class="col-md-6 mb-4">
+
+                    <div id="carouselMookata" class="carousel slide" data-bs-ride="carousel">
+
+                        <div class="carousel-inner">
+
+                            <div class="carousel-item active">
+                                <img src="https://lh3.googleusercontent.com/p/AF1QipN95wYfUtdX11hcY4oGlmDCZ7Peva3imtsTEemB=w243-h203-n-k-no-nu"
+                                    alt="Slide 1">
+                            </div>
+
+                            <div class="carousel-item">
+                                <img src="https://lh3.googleusercontent.com/gps-cs-s/AHVAwepAGF9c51m8z0SdWDHyUXcqA5kJ03bfMbFUi3oMHY4UoVdFrr7S5aRMTWdiPozZGrll4UmuurylXrkU-pqUtvJY-eOhBk3nU2f4DiAVKyOcwlOhh-IPCtjCpowPuuRwqLKO1ejscg=w243-h174-n-k-no-nu"
+                                    alt="Slide 2">
+                            </div>
+
+                            <div class="carousel-item">
+                                <img src="https://lh3.googleusercontent.com/gps-cs-s/AHVAwepG2rvLQXeM0TXTaUVyWOLZyo0YAFnbZY8ZP3LsSYgMiKhboC1mMGP1SlrJxHTt9Rr2wlNlVMznKXRP1D8k93kFzS3KyAxQEFzxHPx8JC5mqx7jtD5JAi7Wfj6_wWghij45xEna=w243-h244-n-k-no-nu"
+                                    alt="Slide 3">
+                            </div>
+
+                            <div class="carousel-item">
+                                <img src="https://lh3.googleusercontent.com/gps-cs-s/AHVAweo8qchVF8drssF1WPVM23jPj8kgyaZ2qvT8_oQrQuFMer8XGJY2zYJwQBRp3eMB29KZsjwqhnabPqv9_Hf-oZoEuFOfhdy9ONOo6wXE5kQG2C6RuEvcIeKMx6xm8fseGEWefK00=w243-h174-n-k-no-nu"
+                                    alt="Slide 4">
+                            </div>
+
+                        </div>
+
+                        <button class="carousel-control-prev" type="button" data-bs-target="#carouselMookata"
+                            data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon"></span>
+                        </button>
+
+                        <button class="carousel-control-next" type="button" data-bs-target="#carouselMookata"
+                            data-bs-slide="next">
+                            <span class="carousel-control-next-icon"></span>
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <footer class=" text-dark py-5 mt-5" id="creator-section" style="scroll-margin-top: 100px;">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-4 mb-3">
+                        <h5>ผู้จัดทำ</h5>
+                        <p class="text secondary">ธณิณธร แซ่ลี้</p>
+                        <p class="text-secondary">มณฆวรรษ ถนอมชาติ</p>
+                        <p class="text-secondary">ธนกร ม่วงเจริญ</p>
+                        <p class="text-secondary">ศิรชัช สุขเกษม</p>
+                        <p class="text-secondary">ศุภโชติ นิลบุตร</p>
+                    </div>
+
+                    <div class="col-md-4 mb-3">
+                        <h5>เมนูทางลัด</h5>
+                        <ul class="list-unstyled">
+                            <li><a href="#" class="text-secondary">หน้าแรก</a></li>
+                            <li><a href="#menu-section" class="text-secondary">เมนูอาหาร</a></li>
+                        </ul>
+                    </div>
+                    <hr class="bg-secondary">
+                    <div class="text-center text-secondary">
+                        <small>Food Around SU</small>
+                    </div>
+                </div>
+        </footer>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
