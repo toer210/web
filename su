@@ -40,7 +40,7 @@
         </div>
     </nav>
     <div class="container py-5 text-center">
-        <h1 class="display-4 text-orange mb-4">SUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUU!!!!!!</h1>
+        <h1 class="display-4 text-orange mb-4">🐷 หมูกะทะ บ้านลูกหมู 🐷</h1>
         <!--ใส่อาหารตรงนี้-->
 
        
@@ -55,76 +55,7 @@
             }
         </style>
 
-        <div class="container mt-5">
-
-            <div class="row align-items-center">
-
-                <!-- ซ้าย : Carousel -->
-                <div class="col-md-6 mb-4">
-
-                    <div id="carouselBoatNoodle" class="carousel slide" data-bs-ride="carousel">
-
-                        <div class="carousel-inner">
-
-                            <div class="carousel-item active">
-                                <img src="https://lh3.googleusercontent.com/gps-cs-s/AHVAweqZDnhvtzXsTX8H5gP9T1MjsyLHtN9BvYuOmEInQHHwmr19DSmuFxmuNFra9o6We_aC9rex0NPLfpRGh5ASG9nZKAnSn-RIjSmbcoTmqkq9JA9nxMgD7YGCh118qt7WKhsw6hiUOw=s680-w680-h510-rw"
-                                    alt="Slide 1">
-                            </div>
-
-                            <div class="carousel-item">
-                                <img src="https://scontent.fbkk22-7.fna.fbcdn.net/v/t39.30808-6/468567435_2386588465007860_6800797842277782456_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=107&ccb=1-7&_nc_sid=2a1932&_nc_eui2=AeFgJSjJufezilOE5Y-WRUUJaUhdRNJpTMdpSF1E0mlMx82tdzAJHcpvzVuZmT4NJYJ0Hq6niSkB3NMITDwxLvXE&_nc_ohc=n6f33bcWS6AQ7kNvwEcDSdg&_nc_oc=AdlSkoMoFHTlv4Pvr3BSJLrGUdca_XgaaSZOnLtJrY0Kf7RNNz447vnewnt4_HkpCgM&_nc_zt=23&_nc_ht=scontent.fbkk22-7.fna&_nc_gid=EIdKiEnBp5GqaMqF5swznQ&_nc_ss=8&oh=00_AfxqTdd1-RJIKz3oAORqEf8kcvEA0zVgiesOiFO2L5MH0w&oe=69BD56ED"
-                                    alt="Slide 2">
-                            </div>
-
-                            <div class="carousel-item">
-                                <img src="https://img.wongnai.com/p/1600x0/2020/03/03/fedbdbca35564e5b90273d423a567aa3.jpg"
-                                    alt="Slide 3">
-                            </div>
-
-                        </div>
-
-                        <button class="carousel-control-prev" type="button" data-bs-target="#carouselBoatNoodle"
-                            data-bs-slide="prev">
-                            <span class="carousel-control-prev-icon"></span>
-                        </button>
-
-                        <button class="carousel-control-next" type="button" data-bs-target="#carouselBoatNoodle"
-                            data-bs-slide="next">
-                            <span class="carousel-control-next-icon"></span>
-                        </button>
-
-                    </div>
-
-                </div>
-
-
-                <!-- ขวา : ข้อมูลร้าน -->
-                <div class="col-md-6 text-start lh-lg">
-
-                    <h2 class="fw-bold mb-3">ก๋วยเตี๋ยวเรือ ท่าสนาม 🍜</h2>
-
-                    <p class="mb-4">
-                        ร้านนี้คือร้านก๋วยเตี๋ยวเรือในดวงใจเด็กศิลปากร รสชาติอร่อยมาก ราคาดีสุดๆ
-                        เริ่มต้นชามเล็ก 15 พิเศษ 30 มีทั้งก๋วยเตี๋ยวเรือ น้ำใส ต้มยำ
-                        ทีเด็ดคือของกินเล่นกากเจียวและลูกชิ้นปิ้ง 
-                        หน้าโรงเรียนสาธิตศิลปากร
-                    </p>
-
-                    <h5 class="fw-semibold">จุดเด่นของร้านนี้</h5>
-
-                    <ul class="ps-3">
-                        <li>เปิด 08.00 - 21.00 </li>
-                        <li>รสชาติเป็นเอกลักษณ์ น้ำซุปเข้มข้น</li>
-                        <li>อยู่ข้างมหาลัยศิลปากร</li>
-                        <li>มีแคปหมูและหมูกระจกบริการ</li>
-                        <li>ราคาเป็นมิตร ปริมาณเยอะ</li>
-                    </ul>
-
-                </div>
-
-            </div>
-
-        </div>
+        
 
 
         <!--อันแรก-->
@@ -139,15 +70,15 @@
                     <h2 class="fw-bold mb-3">หมูกะทะ บ้านลูกหมู</h2>
 
                     <p class="mb-4">
-                        ร้านนี้คือกินบ่อยมากขายเป็นชุด ราคาดี ส่วนมากสั่งชุดละ300
-                        วัตถุดิบดี กุ้งคือสดสุดๆ หมูสไลด์มาบางมาก น้ำจิ้มอร่อยไม่เลี่ยน คือเมนูสามารถสั่งเพิ่มเติมได้
+                        ร้านนี้คือกินบ่อยมากขายเป็นชุด ราคาดี เริ่มต้นชุดละ 250
+                        วัตถุดิบดี กุ้งคือสดสุดๆ หมูสไลด์มาบางๆ น้ำจิ้มอร่อยไม่เลี่ยน คือเมนูสามารถสั่งเพิ่มเติมได้
                         แต่ก็เสียตั้งเป็นจานๆ เป็นร้านหมูกะที่ถูกต้อง กะหล่ำปลี มาม่าส้มตำ บุฟเฟ่ต์ 
                         ร้านอยู่ใกล้ๆ กับข้าวมันไก่ป่าจ๋า บรรยากาศดี้
                         ตอนเก็บตั้งจะมีน้ำ หวานมาเสิร์ฟพรีให้ล้างปากด้วยคนละแก้วเลย 
                         อร่อยสดชื่นๆ เมนูน้ำก็คละกันไปแล้วแต่วัน
                     </p>
 
-                    <h5 class="fw-semibold">จุดเด่นของร้าน หมูกะทะ บ้านลูกหมู</h5>
+                    <h5 class="fw-semibold">จุดเด่นของร้าน</h5>
 
                     <ul class="ps-3">
                         <li>เปิดทุกวัน 15:00 - 0:00 น.</li>
